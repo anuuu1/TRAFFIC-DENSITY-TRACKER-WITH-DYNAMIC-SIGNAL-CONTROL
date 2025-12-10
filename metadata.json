@@ -1,0 +1,7 @@
+{
+  "name": "TrafficFlow AI",
+  "description": "Real-time traffic density tracking system using browser-based computer vision (TensorFlow.js) to detect vehicles and optimize signal wait times dynamically.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
